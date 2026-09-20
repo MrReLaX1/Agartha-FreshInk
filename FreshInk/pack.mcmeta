@@ -1,0 +1,16 @@
+{
+  "pack": {
+    "description": [
+      {
+        "text": "Fresh Ink",
+        "color": "aqua"
+      },
+      {
+        "text": "every cartographer map is one of a kind",
+        "color": "gray"
+      }
+    ],
+    "min_format": 121,
+    "max_format": 121
+  }
+}
