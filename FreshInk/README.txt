@@ -125,9 +125,11 @@ GOOD TO KNOW
   souvenir map in those slots — harmless, but pointless.
 
 CHANGELOG
-v2.1 - Minecraft 26.4 (data pack format 129). No gameplay change:
-       the 26.4 explorer maps, loot tables and cartographer trades
-       are the same as in 26.3.
+v2.1 - Minecraft 26.4 (data pack format 129). The 26.4 explorer
+       maps, loot tables and cartographer trades are the same as
+       in 26.3. Fixed: when no destination could be found at all
+       (e.g. in the Nether or the End), the sealed map was handed
+       back four times instead of once.
 v2.0 - Minecraft 26.3 (data pack format 121). Maps are checked
        against the destinations already handed out and re-charted
        if needed (guards against rapid-purchase duplicates on
