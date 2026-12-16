@@ -1,8 +1,9 @@
 ==============================================
-  FRESH INK  —  v2.0
+  FRESH INK  —  v2.1
   Every cartographer map is one of a kind
-  Minecraft Java 26.3
-  (for 26.1 – 26.2, use Fresh Ink v1.2)
+  Minecraft Java 26.4
+  (for 26.3, use Fresh Ink v2.0;
+   for 26.1 – 26.2, use Fresh Ink v1.2)
 ==============================================
 
 WHAT IT DOES
@@ -79,18 +80,18 @@ still offered by an old cartographer, are recognised and
 exchanged for the new 26.3 explorer map items as usual.
 
 TROUBLESHOOTING / DEPANNAGE
-When you join the world, a cyan "[Fresh Ink] v2.0 for Minecraft
-26.3 is active" message appears once. If you never see it, the
+When you join the world, a cyan "[Fresh Ink] v2.1 for Minecraft
+26.4 is active" message appears once. If you never see it, the
 pack is not loaded:
 - Make sure only ONE Fresh Ink zip is in the datapacks folder.
-  An old v1.x zip cannot load on 26.3 and makes the game offer
-  "Safe Mode"; loading in safe mode disables the packs AND
+  An older zip (v1.x, v2.0) cannot load on 26.4 and makes
+  the game offer "Safe Mode"; loading in safe mode disables the packs AND
   remembers that choice for the world. Fix: delete the old zip,
   then Edit world > Data Packs and move Fresh Ink back to the
   "Selected" side (or run /datapack enable "file/<zip name>"),
   then quit and re-open the world.
 - /datapack list must show the pack as enabled.
-- ANY other data pack that fails to load on 26.3 also triggers
+- ANY other data pack that fails to load on 26.4 also triggers
   Safe Mode and disables Fresh Ink with it. Look in
   logs/latest.log for "Failed to parse ... from pack file/<name>"
   and update or remove that pack.
@@ -99,14 +100,14 @@ pack is not loaded:
   the moment it enters your inventory (sound + action bar
   message).
 --
-Un message cyan "[Fresh Ink] v2.0 pour Minecraft 26.3 activé"
+Un message cyan "[Fresh Ink] v2.1 pour Minecraft 26.4 activé"
 apparaît une fois quand vous rejoignez le monde. Sans ce message,
 le pack n'est pas chargé : un seul zip Fresh Ink dans le dossier
-datapacks (un ancien zip v1.x fait proposer le "mode sans échec",
+datapacks (un ancien zip v1.x ou v2.0 fait proposer le "mode sans échec",
 qui désactive les packs et le mémorise pour le monde : supprimez
 l'ancien zip, puis Modifier le monde > Packs de données, remettez
 Fresh Ink à droite, quittez et rouvrez le monde). Tout autre datapack
-qui échoue à charger en 26.3 déclenche aussi le mode sans échec
+qui échoue à charger en 26.4 déclenche aussi le mode sans échec
 (voir logs/latest.log : "Failed to parse ... from pack file/...").
 Les offres de cartes d'un cartographe doivent afficher une étoile
 dorée (carte scellée) dans les 5 s.
@@ -124,6 +125,9 @@ GOOD TO KNOW
   souvenir map in those slots — harmless, but pointless.
 
 CHANGELOG
+v2.1 - Minecraft 26.4 (data pack format 129). No gameplay change:
+       the 26.4 explorer maps, loot tables and cartographer trades
+       are the same as in 26.3.
 v2.0 - Minecraft 26.3 (data pack format 121). Maps are checked
        against the destinations already handed out and re-charted
        if needed (guards against rapid-purchase duplicates on
