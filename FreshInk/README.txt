@@ -84,8 +84,8 @@ When you join the world, a cyan "[Fresh Ink] v2.1 for Minecraft
 26.4 is active" message appears once. If you never see it, the
 pack is not loaded:
 - Make sure only ONE Fresh Ink zip is in the datapacks folder.
-  An older zip (v1.x, v2.0) cannot load on 26.4 and makes
-  the game offer "Safe Mode"; loading in safe mode disables the packs AND
+  An old v1.x zip cannot load on 26.4 and makes the game offer
+  "Safe Mode"; loading in safe mode disables the packs AND
   remembers that choice for the world. Fix: delete the old zip,
   then Edit world > Data Packs and move Fresh Ink back to the
   "Selected" side (or run /datapack enable "file/<zip name>"),
@@ -103,7 +103,7 @@ pack is not loaded:
 Un message cyan "[Fresh Ink] v2.1 pour Minecraft 26.4 activé"
 apparaît une fois quand vous rejoignez le monde. Sans ce message,
 le pack n'est pas chargé : un seul zip Fresh Ink dans le dossier
-datapacks (un ancien zip v1.x ou v2.0 fait proposer le "mode sans échec",
+datapacks (un ancien zip v1.x fait proposer le "mode sans échec",
 qui désactive les packs et le mémorise pour le monde : supprimez
 l'ancien zip, puis Modifier le monde > Packs de données, remettez
 Fresh Ink à droite, quittez et rouvrez le monde). Tout autre datapack
